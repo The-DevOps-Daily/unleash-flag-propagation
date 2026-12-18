@@ -41,8 +41,9 @@ for (const rows of clients) {
   });
 }
 const probeVals = probe.filter((r) => r.ev === 'value');
-const floor = flips.map((f) => {
-  const hit = probeVals.find((v) => v.v === f.to && v.t >= f.tSent);
+const floor = flips.map((f, k) => {
+  const end = flips[k + 1]?.tSent ?? Infinity;
+  const hit = probeVals.find((v) => v.v === f.to && v.t >= f.tSent && v.t < end);
   return hit ? hit.t - f.tSent : null;
 });
 const all = lags.flat();
@@ -61,6 +62,7 @@ const summary = {
   slowestClientPerFlipMs: s5(slowest),
   medianClientPerFlipMs: s5(median),
   serverFloorMs: s5(floor.filter((x) => x !== null)),
+  probeMissed: floor.filter((x) => x === null).length,
   adminApiMs: s5(flips.map((f) => f.tAck - f.tSent)),
   fetchesPerSecond: +(fetches / ((tLast - tFirst) / 1000)).toFixed(1),
   modeSwitches: modes, warnings: warns, errors,

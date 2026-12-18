@@ -16,7 +16,10 @@ for (const kind of new Set(runs.map((r) => r.kind ?? 'coldstart'))) {
   const h = new Set(runs.filter((r) => (r.kind ?? 'coldstart') === kind).map((r) => r.codeHash));
   if (h.size !== 1) throw new Error(`mixed code hashes in ${kind}: ${[...h].join(', ')}`);
 }
-const s = (ms) => (ms === null || ms === undefined ? 'n/a' : (ms / 1000).toFixed(2));
+// Integer milliseconds to seconds with two decimals, rounding half up (toFixed on a float
+// rounds 15.315 down to 15.31).
+const sec = (ms) => Math.round(ms / 10) / 100;
+const s = (ms) => (ms === null || ms === undefined ? 'n/a' : sec(ms).toFixed(2));
 const lines = [`# Results (code ${[...hashes].join(', ')})`, '', 'Times in seconds. Percentiles are nearest-rank.', ''];
 
 const prop = runs.filter((r) => r.kind === 'propagation').sort((a, b) => b.refreshMs - a.refreshMs);
@@ -52,10 +55,10 @@ writeFileSync(join(ROOT, 'results', 'summary.md'), `${lines.join('\n')}\n`);
 const charts = { slowestPerFlipS: {}, perClientLagS: {} };
 for (const r of prop) {
   const lags = JSON.parse(readFileSync(join(runsDir, r.dir, 'lags.json'), 'utf8'));
-  charts.slowestPerFlipS[r.dir] = lags.flips.map((f) => +(Math.max(...f.lagsMs) / 1000).toFixed(2));
+  charts.slowestPerFlipS[r.dir] = lags.flips.map((f) => sec(Math.max(...f.lagsMs)));
   // Every client sample, sorted, then every 10th, for a CDF that stays small enough to embed.
   const all = lags.flips.flatMap((f) => f.lagsMs).sort((a, b) => a - b);
-  charts.perClientLagS[r.dir] = all.filter((_, i) => i % 10 === 0 || i === all.length - 1).map((x) => +(x / 1000).toFixed(2));
+  charts.perClientLagS[r.dir] = all.filter((_, i) => i % 10 === 0 || i === all.length - 1).map(sec);
 }
 writeFileSync(join(ROOT, 'results', 'charts.json'), `${JSON.stringify(charts)}\n`);
 console.log(lines.join('\n'));
