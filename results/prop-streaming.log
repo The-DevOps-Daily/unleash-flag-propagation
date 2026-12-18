@@ -1,0 +1,73 @@
+all 100 clients synchronized
+clients with flag off before flips: 100
+flip 1/10 -> on (95 ms), next gap drawn
+flip 2/10 -> off (31 ms), next gap drawn
+flip 3/10 -> on (33 ms), next gap drawn
+flip 4/10 -> off (26 ms), next gap drawn
+flip 5/10 -> on (42 ms), next gap drawn
+flip 6/10 -> off (16 ms), next gap drawn
+flip 7/10 -> on (26 ms), next gap drawn
+flip 8/10 -> off (27 ms), next gap drawn
+flip 9/10 -> on (36 ms), next gap drawn
+flip 10/10 -> off (27 ms), next gap drawn
+{
+  "run": "prop-streaming-1797582879",
+  "codeHash": "7fce29349b8b884c",
+  "kind": "propagation",
+  "refreshMs": 15000,
+  "mode": "streaming",
+  "clients": 100,
+  "flips": 10,
+  "samples": 1000,
+  "missed": 0,
+  "perClientLagMs": {
+    "n": 1000,
+    "p50": 8044,
+    "p95": 14836,
+    "p99": 15553,
+    "max": 15942
+  },
+  "slowestClientPerFlipMs": {
+    "n": 10,
+    "p50": 15210,
+    "p95": 15942,
+    "p99": 15942,
+    "max": 15942
+  },
+  "medianClientPerFlipMs": {
+    "n": 10,
+    "p50": 7656,
+    "p95": 8986,
+    "p99": 8986,
+    "max": 8986
+  },
+  "serverFloorMs": {
+    "n": 10,
+    "p50": 454,
+    "p95": 976,
+    "p99": 976,
+    "max": 976
+  },
+  "adminApiMs": {
+    "n": 10,
+    "p50": 27,
+    "p95": 95,
+    "p99": 95,
+    "max": 95
+  },
+  "fetchesPerSecond": 6.7,
+  "modeSwitches": {},
+  "warnings": {
+    "Not Found": 100
+  },
+  "errors": 0,
+  "unleashCpuPct": {
+    "avg": 8.5,
+    "max": 34.58
+  },
+  "postgresCpuPct": {
+    "avg": 3.3,
+    "max": 12.07
+  },
+  "clientsRssMbMax": 6560
+}

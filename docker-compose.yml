@@ -1,0 +1,32 @@
+# Unleash open source 8.4.0 + Postgres, both reachable on 127.0.0.1 only.
+# nginx (host network, 127.0.0.1:8080) is the "proxy in front of Unleash" for the 502 outage variant.
+services:
+  db:
+    image: postgres:17.7-alpine
+    environment:
+      POSTGRES_USER: unleash
+      POSTGRES_PASSWORD: unleash
+      POSTGRES_DB: unleash
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "unleash"]
+      interval: 2s
+      retries: 30
+  unleash:
+    image: unleashorg/unleash-server:8.4.0
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:4242:4242"
+    environment:
+      DATABASE_URL: postgres://unleash:unleash@db:5432/unleash
+      DATABASE_SSL: "false"
+      LOG_LEVEL: warn
+      # Tokens come from .env (written by remote/20-setup.sh), never from the command line.
+      INIT_ADMIN_API_TOKENS: ${UNLEASH_ADMIN_TOKEN}
+      INIT_BACKEND_API_TOKENS: ${UNLEASH_CLIENT_TOKEN}
+  nginx:
+    image: nginx:1.29-alpine
+    network_mode: host
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro

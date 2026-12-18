@@ -1,0 +1,14 @@
+date: 2026-12-18T07:52:25Z
+kernel: 6.8.0-155-generic
+4
+               total        used        free      shared  buff/cache   available
+Mem:            7941         967        4759          22        2544        6973
+docker: Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2
+node: v22.21.1
+unleash-client: 6.12.2
+unleash server: 8.4.0
+{"health":"GOOD"}
+CONTAINER           REPOSITORY                  TAG                 PLATFORM            IMAGE ID            SIZE                CREATED
+lab-db-1            postgres                    17.7-alpine         linux/amd64         bb377b7239d2        111MB               32 seconds ago
+lab-nginx-1         nginx                       1.29-alpine         linux/amd64         5616878291a2        26MB                37 seconds ago
+lab-unleash-1       unleashorg/unleash-server   8.4.0               linux/amd64         f618b247ef7d        102MB               21 seconds ago

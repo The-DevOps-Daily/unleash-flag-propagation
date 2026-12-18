@@ -1,0 +1,315 @@
+/root/lab/tmp/coldstart/bootstrap-off.json demo-flag=false
+/root/lab/tmp/coldstart/bootstrap-on.json demo-flag=true
+{"scenario":"prep-missing-dir","run":"coldstart-1797586440","rep":0,"values":{"0ms":false,"100ms":true,"1000ms":true,"3000ms":true},"ready":45,"synchronized":45,"startUnleash":45,"startUnleashRejected":null,"warns":1,"errors":1,"firstError":"Unleash Repository error: ENOENT: no such file or directory, open '/root/lab/tmp/coldstart/missing-dir/unleash-backup-propagation-lab.json'"}
+ls: cannot access '/root/lab/tmp/coldstart/missing-dir': No such file or directory
+total 4
+-rw-r--r-- 1 root root 299 Dec 18 09:34 unleash-backup-propagation-lab.json
+server down
+server back
+{
+  "run": "coldstart-1797586440",
+  "codeHash": "2f7f12f4f438defc",
+  "liveFlag": "on",
+  "observeMs": 10000,
+  "scenarios": {
+    "up-empty": {
+      "reps": 20,
+      "values": {
+        "0ms": {
+          "false": 20
+        },
+        "100ms": {
+          "true": 20
+        },
+        "1000ms": {
+          "true": 20
+        },
+        "5000ms": {
+          "true": 20
+        },
+        "10000ms": {
+          "true": 20
+        }
+      },
+      "ready": {
+        "count": 20,
+        "p50": 38,
+        "max": 60
+      },
+      "synchronized": {
+        "count": 20,
+        "p50": 38,
+        "max": 60
+      },
+      "startUnleash": {
+        "count": 20,
+        "p50": 38,
+        "max": 60
+      },
+      "startUnleashRejected": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "rejectReasons": []
+    },
+    "down-empty": {
+      "reps": 20,
+      "values": {
+        "0ms": {
+          "false": 20
+        },
+        "100ms": {
+          "false": 20
+        },
+        "1000ms": {
+          "false": 20
+        },
+        "5000ms": {
+          "false": 20
+        },
+        "10000ms": {
+          "false": 20
+        }
+      },
+      "ready": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "synchronized": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "startUnleash": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "startUnleashRejected": {
+        "count": 20,
+        "p50": 3032,
+        "max": 3062
+      },
+      "rejectReasons": [
+        "Unleash Repository error: request to http://127.0.0.1:4242/api/client/features failed, reason: connect ECONNREFUSED 127.0.0.1:4242"
+      ]
+    },
+    "down-empty-fallback-true": {
+      "reps": 20,
+      "values": {
+        "0ms": {
+          "true": 20
+        },
+        "100ms": {
+          "true": 20
+        },
+        "1000ms": {
+          "true": 20
+        },
+        "5000ms": {
+          "true": 20
+        },
+        "10000ms": {
+          "true": 20
+        }
+      },
+      "ready": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "synchronized": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "startUnleash": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "startUnleashRejected": {
+        "count": 20,
+        "p50": 3036,
+        "max": 3047
+      },
+      "rejectReasons": [
+        "Unleash Repository error: request to http://127.0.0.1:4242/api/client/features failed, reason: connect ECONNREFUSED 127.0.0.1:4242"
+      ]
+    },
+    "down-backup": {
+      "reps": 20,
+      "values": {
+        "0ms": {
+          "false": 20
+        },
+        "100ms": {
+          "true": 20
+        },
+        "1000ms": {
+          "true": 20
+        },
+        "5000ms": {
+          "true": 20
+        },
+        "10000ms": {
+          "true": 20
+        }
+      },
+      "ready": {
+        "count": 20,
+        "p50": 29,
+        "max": 44
+      },
+      "synchronized": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "startUnleash": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "startUnleashRejected": {
+        "count": 20,
+        "p50": 3035,
+        "max": 3045
+      },
+      "rejectReasons": [
+        "Unleash Repository error: request to http://127.0.0.1:4242/api/client/features failed, reason: connect ECONNREFUSED 127.0.0.1:4242"
+      ]
+    },
+    "down-bootstrap": {
+      "reps": 20,
+      "values": {
+        "0ms": {
+          "false": 20
+        },
+        "100ms": {
+          "true": 20
+        },
+        "1000ms": {
+          "true": 20
+        },
+        "5000ms": {
+          "true": 20
+        },
+        "10000ms": {
+          "true": 20
+        }
+      },
+      "ready": {
+        "count": 20,
+        "p50": 29,
+        "max": 53
+      },
+      "synchronized": {
+        "count": 20,
+        "p50": 29,
+        "max": 53
+      },
+      "startUnleash": {
+        "count": 20,
+        "p50": 29,
+        "max": 53
+      },
+      "startUnleashRejected": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "rejectReasons": []
+    },
+    "down-stale-bootstrap-fresh-backup": {
+      "reps": 20,
+      "values": {
+        "0ms": {
+          "false": 20
+        },
+        "100ms": {
+          "false": 20
+        },
+        "1000ms": {
+          "false": 20
+        },
+        "5000ms": {
+          "false": 20
+        },
+        "10000ms": {
+          "false": 20
+        }
+      },
+      "ready": {
+        "count": 20,
+        "p50": 28,
+        "max": 41
+      },
+      "synchronized": {
+        "count": 20,
+        "p50": 29,
+        "max": 42
+      },
+      "startUnleash": {
+        "count": 20,
+        "p50": 30,
+        "max": 42
+      },
+      "startUnleashRejected": {
+        "count": 0,
+        "p50": null,
+        "max": null
+      },
+      "rejectReasons": []
+    },
+    "down-stale-bootstrap-fresh-backup-override-false": {
+      "reps": 20,
+      "values": {
+        "0ms": {
+          "false": 20
+        },
+        "100ms": {
+          "true": 18,
+          "false": 2
+        },
+        "1000ms": {
+          "true": 18,
+          "false": 2
+        },
+        "5000ms": {
+          "true": 18,
+          "false": 2
+        },
+        "10000ms": {
+          "true": 18,
+          "false": 2
+        }
+      },
+      "ready": {
+        "count": 20,
+        "p50": 28,
+        "max": 71
+      },
+      "synchronized": {
+        "count": 2,
+        "p50": 30,
+        "max": 30
+      },
+      "startUnleash": {
+        "count": 2,
+        "p50": 30,
+        "max": 30
+      },
+      "startUnleashRejected": {
+        "count": 18,
+        "p50": 3035,
+        "max": 3078
+      },
+      "rejectReasons": [
+        "Unleash Repository error: request to http://127.0.0.1:4242/api/client/features failed, reason: connect ECONNREFUSED 127.0.0.1:4242"
+      ]
+    }
+  }
+}

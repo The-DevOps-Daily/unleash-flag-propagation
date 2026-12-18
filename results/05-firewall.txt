@@ -1,0 +1,19 @@
+# DigitalOcean firewall (attached by droplet ID)
+unleash-prop-lab    protocol:tcp,ports:22,address:<ip>/32,action:allow
+# host firewall
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    <ip>              
+
+LISTEN 0      128          0.0.0.0:4242      0.0.0.0:*          
+LISTEN 0      128          0.0.0.0:8080      0.0.0.0:*          
+# from outside (this machine)
+port 4242: no answer within 8 s (closed)
+port 8080: no answer within 8 s (closed)
+port 22: open (expected)
+result: PASS

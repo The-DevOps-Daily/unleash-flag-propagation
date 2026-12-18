@@ -1,0 +1,59 @@
+{
+  "run": "prop-1s-1797582535",
+  "codeHash": "7fce29349b8b884c",
+  "kind": "propagation",
+  "refreshMs": 1000,
+  "mode": "polling",
+  "clients": 100,
+  "flips": 60,
+  "samples": 6000,
+  "missed": 0,
+  "perClientLagMs": {
+    "n": 6000,
+    "p50": 1050,
+    "p95": 1687,
+    "p99": 1886,
+    "max": 2010
+  },
+  "slowestClientPerFlipMs": {
+    "n": 60,
+    "p50": 1624,
+    "p95": 1959,
+    "p99": 2010,
+    "max": 2010
+  },
+  "medianClientPerFlipMs": {
+    "n": 60,
+    "p50": 1070,
+    "p95": 1442,
+    "p99": 1606,
+    "max": 1606
+  },
+  "serverFloorMs": {
+    "n": 60,
+    "p50": 657,
+    "p95": 990,
+    "p99": 1044,
+    "max": 1044
+  },
+  "adminApiMs": {
+    "n": 60,
+    "p50": 28,
+    "p95": 71,
+    "p99": 139,
+    "max": 139
+  },
+  "fetchesPerSecond": 99.2,
+  "modeSwitches": {},
+  "warnings": {},
+  "errors": 0,
+  "unleashCpuPct": {
+    "avg": 28.2,
+    "max": 56.8
+  },
+  "postgresCpuPct": {
+    "avg": 3.5,
+    "max": 13.84
+  },
+  "clientsRssMbMax": 6942
+}

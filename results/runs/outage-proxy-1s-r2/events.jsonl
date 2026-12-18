@@ -1,0 +1,4 @@
+{"run":"outage-proxy-1s-r2-1797585506","t":1797585524008,"ev":"kill"}
+{"run":"outage-proxy-1s-r2-1797585506","t":1797585524691,"ev":"killed"}
+{"run":"outage-proxy-1s-r2-1797585506","t":1797585585359,"ev":"start"}
+{"run":"outage-proxy-1s-r2-1797585506","t":1797585594569,"ev":"healthy"}

@@ -1,0 +1,2 @@
+GET /api/client/streaming -> 404 application/json; charset=utf-8 | {"id":"8378a013-5a3e-4f98-8102-81d0fc6f81cc","name":"NotFoundError","message":"The path you were looking for (/api/client/streaming) is not available.","details
+GET /api/client/features -> 200 application/json; charset=utf-8 | {"version":2,"features":[{"name":"demo-flag","type":"release","enabled":false,"project":"default","strategies":[{"name":"flexibleRollout","constraints":[],"para

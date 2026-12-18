@@ -1,0 +1,16 @@
+{
+  "codeHash": "7fce29349b8b884c",
+  "node": "v22.21.1",
+  "run": "prop-streaming-1797582879",
+  "kind": "propagation",
+  "refreshMs": "15000",
+  "mode": "streaming",
+  "clients": "100",
+  "flips": "10",
+  "minGapS": "25",
+  "maxGapS": "40",
+  "seed": "104",
+  "url": "http://127.0.0.1:4242/api",
+  "started": "2026-12-18T08:34:41Z",
+  "ended": "2026-12-18T08:41:16.624Z"
+}

@@ -1,0 +1,91 @@
+all 100 clients synchronized
+clients with flag off before flips: 100
+flip 1/30 -> on (160 ms), next gap drawn
+flip 2/30 -> off (128 ms), next gap drawn
+flip 3/30 -> on (32 ms), next gap drawn
+flip 4/30 -> off (30 ms), next gap drawn
+flip 5/30 -> on (50 ms), next gap drawn
+flip 6/30 -> off (22 ms), next gap drawn
+flip 7/30 -> on (21 ms), next gap drawn
+flip 8/30 -> off (25 ms), next gap drawn
+flip 9/30 -> on (37 ms), next gap drawn
+flip 10/30 -> off (17 ms), next gap drawn
+flip 11/30 -> on (26 ms), next gap drawn
+flip 12/30 -> off (24 ms), next gap drawn
+flip 13/30 -> on (127 ms), next gap drawn
+flip 14/30 -> off (16 ms), next gap drawn
+flip 15/30 -> on (37 ms), next gap drawn
+flip 16/30 -> off (51 ms), next gap drawn
+flip 17/30 -> on (59 ms), next gap drawn
+flip 18/30 -> off (30 ms), next gap drawn
+flip 19/30 -> on (62 ms), next gap drawn
+flip 20/30 -> off (66 ms), next gap drawn
+flip 21/30 -> on (23 ms), next gap drawn
+flip 22/30 -> off (23 ms), next gap drawn
+flip 23/30 -> on (69 ms), next gap drawn
+flip 24/30 -> off (27 ms), next gap drawn
+flip 25/30 -> on (56 ms), next gap drawn
+flip 26/30 -> off (30 ms), next gap drawn
+flip 27/30 -> on (52 ms), next gap drawn
+flip 28/30 -> off (25 ms), next gap drawn
+flip 29/30 -> on (40 ms), next gap drawn
+flip 30/30 -> off (25 ms), next gap drawn
+{
+  "run": "prop-15s-1797580942",
+  "codeHash": "7fce29349b8b884c",
+  "kind": "propagation",
+  "refreshMs": 15000,
+  "mode": "polling",
+  "clients": 100,
+  "flips": 30,
+  "samples": 3000,
+  "missed": 0,
+  "perClientLagMs": {
+    "n": 3000,
+    "p50": 7942,
+    "p95": 14841,
+    "p99": 15429,
+    "max": 16015
+  },
+  "slowestClientPerFlipMs": {
+    "n": 30,
+    "p50": 15315,
+    "p95": 15951,
+    "p99": 16015,
+    "max": 16015
+  },
+  "medianClientPerFlipMs": {
+    "n": 30,
+    "p50": 7750,
+    "p95": 10129,
+    "p99": 10431,
+    "max": 10431
+  },
+  "serverFloorMs": {
+    "n": 30,
+    "p50": 524,
+    "p95": 1015,
+    "p99": 1091,
+    "max": 1091
+  },
+  "adminApiMs": {
+    "n": 30,
+    "p50": 30,
+    "p95": 128,
+    "p99": 160,
+    "max": 160
+  },
+  "fetchesPerSecond": 6.7,
+  "modeSwitches": {},
+  "warnings": {},
+  "errors": 0,
+  "unleashCpuPct": {
+    "avg": 9.8,
+    "max": 47.5
+  },
+  "postgresCpuPct": {
+    "avg": 3.5,
+    "max": 11.68
+  },
+  "clientsRssMbMax": 6587
+}

@@ -1,0 +1,10 @@
+{
+  "name": "unleash-flag-propagation",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "unleash-client": "6.12.2"
+  }
+}

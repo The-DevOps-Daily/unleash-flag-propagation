@@ -1,0 +1,121 @@
+all 100 clients synchronized
+clients with flag off before flips: 100
+flip 1/60 -> on (110 ms), next gap drawn
+flip 2/60 -> off (31 ms), next gap drawn
+flip 3/60 -> on (37 ms), next gap drawn
+flip 4/60 -> off (20 ms), next gap drawn
+flip 5/60 -> on (24 ms), next gap drawn
+flip 6/60 -> off (26 ms), next gap drawn
+flip 7/60 -> on (32 ms), next gap drawn
+flip 8/60 -> off (14 ms), next gap drawn
+flip 9/60 -> on (43 ms), next gap drawn
+flip 10/60 -> off (139 ms), next gap drawn
+flip 11/60 -> on (83 ms), next gap drawn
+flip 12/60 -> off (46 ms), next gap drawn
+flip 13/60 -> on (42 ms), next gap drawn
+flip 14/60 -> off (19 ms), next gap drawn
+flip 15/60 -> on (28 ms), next gap drawn
+flip 16/60 -> off (66 ms), next gap drawn
+flip 17/60 -> on (53 ms), next gap drawn
+flip 18/60 -> off (21 ms), next gap drawn
+flip 19/60 -> on (71 ms), next gap drawn
+flip 20/60 -> off (45 ms), next gap drawn
+flip 21/60 -> on (25 ms), next gap drawn
+flip 22/60 -> off (21 ms), next gap drawn
+flip 23/60 -> on (25 ms), next gap drawn
+flip 24/60 -> off (23 ms), next gap drawn
+flip 25/60 -> on (34 ms), next gap drawn
+flip 26/60 -> off (30 ms), next gap drawn
+flip 27/60 -> on (26 ms), next gap drawn
+flip 28/60 -> off (16 ms), next gap drawn
+flip 29/60 -> on (36 ms), next gap drawn
+flip 30/60 -> off (15 ms), next gap drawn
+flip 31/60 -> on (29 ms), next gap drawn
+flip 32/60 -> off (20 ms), next gap drawn
+flip 33/60 -> on (23 ms), next gap drawn
+flip 34/60 -> off (24 ms), next gap drawn
+flip 35/60 -> on (32 ms), next gap drawn
+flip 36/60 -> off (14 ms), next gap drawn
+flip 37/60 -> on (54 ms), next gap drawn
+flip 38/60 -> off (29 ms), next gap drawn
+flip 39/60 -> on (20 ms), next gap drawn
+flip 40/60 -> off (17 ms), next gap drawn
+flip 41/60 -> on (34 ms), next gap drawn
+flip 42/60 -> off (15 ms), next gap drawn
+flip 43/60 -> on (44 ms), next gap drawn
+flip 44/60 -> off (20 ms), next gap drawn
+flip 45/60 -> on (31 ms), next gap drawn
+flip 46/60 -> off (17 ms), next gap drawn
+flip 47/60 -> on (23 ms), next gap drawn
+flip 48/60 -> off (28 ms), next gap drawn
+flip 49/60 -> on (37 ms), next gap drawn
+flip 50/60 -> off (16 ms), next gap drawn
+flip 51/60 -> on (23 ms), next gap drawn
+flip 52/60 -> off (16 ms), next gap drawn
+flip 53/60 -> on (29 ms), next gap drawn
+flip 54/60 -> off (47 ms), next gap drawn
+flip 55/60 -> on (34 ms), next gap drawn
+flip 56/60 -> off (18 ms), next gap drawn
+flip 57/60 -> on (21 ms), next gap drawn
+flip 58/60 -> off (16 ms), next gap drawn
+flip 59/60 -> on (62 ms), next gap drawn
+flip 60/60 -> off (29 ms), next gap drawn
+{
+  "run": "prop-1s-1797582535",
+  "codeHash": "7fce29349b8b884c",
+  "kind": "propagation",
+  "refreshMs": 1000,
+  "mode": "polling",
+  "clients": 100,
+  "flips": 60,
+  "samples": 6000,
+  "missed": 0,
+  "perClientLagMs": {
+    "n": 6000,
+    "p50": 1050,
+    "p95": 1687,
+    "p99": 1886,
+    "max": 2010
+  },
+  "slowestClientPerFlipMs": {
+    "n": 60,
+    "p50": 1624,
+    "p95": 1959,
+    "p99": 2010,
+    "max": 2010
+  },
+  "medianClientPerFlipMs": {
+    "n": 60,
+    "p50": 1070,
+    "p95": 1442,
+    "p99": 1606,
+    "max": 1606
+  },
+  "serverFloorMs": {
+    "n": 60,
+    "p50": 657,
+    "p95": 990,
+    "p99": 1044,
+    "max": 1044
+  },
+  "adminApiMs": {
+    "n": 60,
+    "p50": 28,
+    "p95": 71,
+    "p99": 139,
+    "max": 139
+  },
+  "fetchesPerSecond": 99.2,
+  "modeSwitches": {},
+  "warnings": {},
+  "errors": 0,
+  "unleashCpuPct": {
+    "avg": 27.4,
+    "max": 56.8
+  },
+  "postgresCpuPct": {
+    "avg": 3.3,
+    "max": 13.84
+  },
+  "clientsRssMbMax": 6942
+}

@@ -1,0 +1,53 @@
+all 100 clients synchronized
+clients with flag on before the outage: 100
+clients with flag on at the end of the outage: 100
+clients with flag off 45s after the recovery flip: 100
+{
+  "run": "outage-proxy-1s-r3-1797585780",
+  "codeHash": "7fce29349b8b884c",
+  "kind": "outage",
+  "variant": "proxy",
+  "refreshMs": 1000,
+  "outageS": 60,
+  "clients": 100,
+  "serverDownMs": 68847,
+  "startToHealthyMs": 8236,
+  "probeUpAfterHealthyMs": -88,
+  "probeSawRecoveryFlipMs": 505,
+  "onAtKill": 100,
+  "changedDuringOutage": 0,
+  "attemptsDuringOutage": {
+    "n": 100,
+    "p50": 8,
+    "p95": 9,
+    "max": 9
+  },
+  "maxPollGapDuringOutageMs": {
+    "n": 100,
+    "p50": 11015,
+    "p95": 11033,
+    "max": 11052
+  },
+  "lastFailToNextAttemptMs": {
+    "n": 100,
+    "p50": 10030,
+    "p95": 10165,
+    "max": 10185
+  },
+  "recoveryFlipLagMs": {
+    "n": 100,
+    "p50": 8061,
+    "p95": 8444,
+    "max": 8495
+  },
+  "recoveryLagFromHealthyMs": {
+    "n": 100,
+    "p50": 8161,
+    "p95": 8544,
+    "max": 8595
+  },
+  "missedWithinWindow": 0,
+  "outageMessages": {
+    "http://127.0.0.1:8080/api/client/features responded 502. Backing off": 800
+  }
+}

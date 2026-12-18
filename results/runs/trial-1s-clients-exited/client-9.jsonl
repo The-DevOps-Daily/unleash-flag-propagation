@@ -1,0 +1,6 @@
+{"run":"trial-1s-1797580362","id":"9","t":1797580365609,"ev":"start","mode":"polling","pid":5031}
+{"run":"trial-1s-1797580362","id":"9","t":1797580365699,"ev":"changed"}
+{"run":"trial-1s-1797580362","id":"9","t":1797580365699,"ev":"warn","msg":"Unleash has not been initialized yet. isEnabled('demo-flag') defaulted to false"}
+{"run":"trial-1s-1797580362","id":"9","t":1797580365700,"ev":"value","v":false,"why":"changed"}
+{"run":"trial-1s-1797580362","id":"9","t":1797580365700,"ev":"synchronized"}
+{"run":"trial-1s-1797580362","id":"9","t":1797580365700,"ev":"ready"}

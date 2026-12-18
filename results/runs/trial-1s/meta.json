@@ -1,0 +1,16 @@
+{
+  "codeHash": "3e0d3492d09356c3",
+  "node": "v22.21.1",
+  "run": "trial-1s-1797580855",
+  "kind": "propagation",
+  "refreshMs": "1000",
+  "mode": "polling",
+  "clients": "10",
+  "flips": "5",
+  "minGapS": "3",
+  "maxGapS": "5",
+  "seed": "7",
+  "url": "http://127.0.0.1:4242/api",
+  "started": "2026-12-18T08:00:57Z",
+  "ended": "2026-12-18T08:01:30.008Z"
+}

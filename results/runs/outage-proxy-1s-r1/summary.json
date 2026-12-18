@@ -1,0 +1,49 @@
+{
+  "run": "outage-proxy-1s-r1-1797585226",
+  "codeHash": "7fce29349b8b884c",
+  "kind": "outage",
+  "variant": "proxy",
+  "refreshMs": 1000,
+  "outageS": 60,
+  "clients": 100,
+  "serverDownMs": 71788,
+  "startToHealthyMs": 10687,
+  "probeUpAfterHealthyMs": -102,
+  "probeSawRecoveryFlipMs": 354,
+  "onAtKill": 100,
+  "changedDuringOutage": 0,
+  "attemptsDuringOutage": {
+    "n": 100,
+    "p50": 9,
+    "p95": 9,
+    "max": 9
+  },
+  "maxPollGapDuringOutageMs": {
+    "n": 100,
+    "p50": 12030,
+    "p95": 12274,
+    "max": 12303
+  },
+  "lastFailToNextAttemptMs": {
+    "n": 100,
+    "p50": 10020,
+    "p95": 10064,
+    "max": 12297
+  },
+  "recoveryFlipLagMs": {
+    "n": 100,
+    "p50": 8945,
+    "p95": 9450,
+    "max": 9482
+  },
+  "recoveryLagFromHealthyMs": {
+    "n": 100,
+    "p50": 9027,
+    "p95": 9532,
+    "max": 9564
+  },
+  "missedWithinWindow": 0,
+  "outageMessages": {
+    "http://127.0.0.1:8080/api/client/features responded 502. Backing off": 873
+  }
+}

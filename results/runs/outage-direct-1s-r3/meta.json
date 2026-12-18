@@ -1,0 +1,15 @@
+{
+  "codeHash": "7fce29349b8b884c",
+  "node": "v22.21.1",
+  "run": "outage-direct-1s-r3-1797585642",
+  "kind": "outage",
+  "variant": "direct",
+  "refreshMs": "1000",
+  "outageS": "60",
+  "afterS": "45",
+  "clients": "100",
+  "seed": "213",
+  "url": "http://127.0.0.1:4242/api",
+  "started": "2026-12-18T09:20:42Z",
+  "ended": "2026-12-18T09:23:00.451Z"
+}

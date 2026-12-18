@@ -1,0 +1,66 @@
+all 10 clients synchronized
+clients with flag off before flips: 10
+flip 1/5 -> on (184 ms), next gap drawn
+flip 2/5 -> off (40 ms), next gap drawn
+flip 3/5 -> on (30 ms), next gap drawn
+flip 4/5 -> off (19 ms), next gap drawn
+flip 5/5 -> on (101 ms), next gap drawn
+{
+  "run": "trial-1s-1797580855",
+  "codeHash": "3e0d3492d09356c3",
+  "kind": "propagation",
+  "refreshMs": 1000,
+  "mode": "polling",
+  "clients": 10,
+  "flips": 5,
+  "samples": 50,
+  "missed": 0,
+  "perClientLagMs": {
+    "n": 50,
+    "p50": 1070,
+    "p95": 1767,
+    "p99": 1824,
+    "max": 1824
+  },
+  "slowestClientPerFlipMs": {
+    "n": 5,
+    "p50": 1468,
+    "p95": 1824,
+    "p99": 1824,
+    "max": 1824
+  },
+  "medianClientPerFlipMs": {
+    "n": 5,
+    "p50": 1049,
+    "p95": 1412,
+    "p99": 1412,
+    "max": 1412
+  },
+  "serverFloorMs": {
+    "n": 5,
+    "p50": 706,
+    "p95": 967,
+    "p99": 967,
+    "max": 967
+  },
+  "adminApiMs": {
+    "n": 5,
+    "p50": 40,
+    "p95": 184,
+    "p99": 184,
+    "max": 184
+  },
+  "fetchesPerSecond": 9.9,
+  "modeSwitches": {},
+  "warnings": {},
+  "errors": 0,
+  "unleashCpuPct": {
+    "avg": 11.8,
+    "max": 22.59
+  },
+  "postgresCpuPct": {
+    "avg": 4.5,
+    "max": 5.85
+  },
+  "clientsRssMbMax": 785
+}

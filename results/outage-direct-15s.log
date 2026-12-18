@@ -1,0 +1,54 @@
+all 100 clients synchronized
+clients with flag on before the outage: 100
+clients with flag on at the end of the outage: 100
+clients with flag off 240s after the recovery flip: 100
+{
+  "run": "outage-direct-15s-1797583276",
+  "codeHash": "7fce29349b8b884c",
+  "kind": "outage",
+  "variant": "direct",
+  "refreshMs": 15000,
+  "outageS": 600,
+  "clients": 100,
+  "serverDownMs": 608538,
+  "startToHealthyMs": 7994,
+  "probeUpAfterHealthyMs": -134,
+  "probeSawRecoveryFlipMs": 593,
+  "onAtKill": 100,
+  "changedDuringOutage": 0,
+  "attemptsDuringOutage": {
+    "n": 100,
+    "p50": 34,
+    "p95": 34,
+    "max": 34
+  },
+  "maxPollGapDuringOutageMs": {
+    "n": 100,
+    "p50": 18021,
+    "p95": 18046,
+    "max": 19032
+  },
+  "lastFailToNextAttemptMs": {
+    "n": 100,
+    "p50": 15007,
+    "p95": 18021,
+    "max": 18084
+  },
+  "recoveryFlipLagMs": {
+    "n": 100,
+    "p50": 5300,
+    "p95": 15146,
+    "max": 15541
+  },
+  "recoveryLagFromHealthyMs": {
+    "n": 100,
+    "p50": 5360,
+    "p95": 15206,
+    "max": 15601
+  },
+  "missedWithinWindow": 0,
+  "outageMessages": {
+    "Unleash Repository error: request to http://127.0.0.1:4242/api/client/features failed, reason: connect ECONNREFUSED 127.": 3332,
+    "Socket keep alive error, retrying in 7500ms": 48
+  }
+}

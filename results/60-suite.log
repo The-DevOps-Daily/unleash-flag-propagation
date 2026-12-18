@@ -1,0 +1,27 @@
+2026-12-18T08:02:22Z start prop-15s
+2026-12-18T08:19:18Z end prop-15s exit 0
+2026-12-18T08:19:18Z start prop-5s
+2026-12-18T08:28:55Z end prop-5s exit 0
+2026-12-18T08:28:55Z start prop-1s
+2026-12-18T08:34:39Z end prop-1s exit 0
+2026-12-18T08:34:39Z start prop-streaming
+2026-12-18T08:41:16Z end prop-streaming exit 0
+2026-12-18T08:41:16Z start outage-direct-15s
+2026-12-18T08:56:18Z end outage-direct-15s exit 0
+2026-12-18T08:56:18Z start outage-proxy-15s
+2026-12-18T09:11:23Z end outage-proxy-15s exit 0
+2026-12-18T09:11:23Z start outage-direct-1s-r1
+2026-12-18T09:13:46Z end outage-direct-1s-r1 exit 0
+2026-12-18T09:13:46Z start outage-proxy-1s-r1
+2026-12-18T09:16:09Z end outage-proxy-1s-r1 exit 0
+2026-12-18T09:16:09Z start outage-direct-1s-r2
+2026-12-18T09:18:26Z end outage-direct-1s-r2 exit 0
+2026-12-18T09:18:26Z start outage-proxy-1s-r2
+2026-12-18T09:20:42Z end outage-proxy-1s-r2 exit 0
+2026-12-18T09:20:42Z start outage-direct-1s-r3
+2026-12-18T09:23:00Z end outage-direct-1s-r3 exit 0
+2026-12-18T09:23:00Z start outage-proxy-1s-r3
+2026-12-18T09:25:15Z end outage-proxy-1s-r3 exit 0
+2026-12-18T09:25:15Z start coldstart
+2026-12-18T09:25:23Z end coldstart exit 0
+2026-12-18T09:25:23Z suite done

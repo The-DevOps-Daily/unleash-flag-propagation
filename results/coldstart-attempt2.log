@@ -1,0 +1,29 @@
+/root/lab/tmp/coldstart/bootstrap-off.json demo-flag=false
+/root/lab/tmp/coldstart/bootstrap-on.json demo-flag=true
+{"scenario":"prep-missing-dir","run":"coldstart-1797586004","rep":0,"values":{"0ms":false,"100ms":true,"1000ms":true,"3000ms":true},"ready":51,"synchronized":51,"startUnleash":51,"warns":1,"errors":1,"firstError":"Unleash Repository error: ENOENT: no such file or directory, open '/root/lab/tmp/coldstart/missing-dir/unleash-backup-propagation-lab.json'"}
+ls: cannot access '/root/lab/tmp/coldstart/missing-dir': No such file or directory
+total 4
+-rw-r--r-- 1 root root 299 Dec 18 09:26 unleash-backup-propagation-lab.json
+server down
+/root/lab/node_modules/minipass-fetch/lib/index.js:130
+      reject(new FetchError(`request to ${request.url} failed, reason: ${
+             ^
+
+FetchError: Unleash Repository error: request to http://127.0.0.1:4242/api/client/features failed, reason: connect ECONNREFUSED 127.0.0.1:4242
+    at ClientRequest.<anonymous> (/root/lab/node_modules/minipass-fetch/lib/index.js:130:14)
+    at ClientRequest.emit (node:events:519:28)
+    at emitErrorEvent (node:_http_client:107:11)
+    at Socket.socketErrorListener (node:_http_client:574:5)
+    at Socket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'ECONNREFUSED',
+  errno: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 4242,
+  type: 'system'
+}
+
+Node.js v22.21.1

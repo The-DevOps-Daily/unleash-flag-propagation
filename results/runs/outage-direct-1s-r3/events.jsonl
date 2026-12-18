@@ -1,0 +1,4 @@
+{"run":"outage-direct-1s-r3-1797585642","t":1797585661960,"ev":"kill"}
+{"run":"outage-direct-1s-r3-1797585642","t":1797585663055,"ev":"killed"}
+{"run":"outage-direct-1s-r3-1797585642","t":1797585724127,"ev":"start"}
+{"run":"outage-direct-1s-r3-1797585642","t":1797585733189,"ev":"healthy"}

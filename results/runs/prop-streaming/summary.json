@@ -1,0 +1,61 @@
+{
+  "run": "prop-streaming-1797582879",
+  "codeHash": "7fce29349b8b884c",
+  "kind": "propagation",
+  "refreshMs": 15000,
+  "mode": "streaming",
+  "clients": 100,
+  "flips": 10,
+  "samples": 1000,
+  "missed": 0,
+  "perClientLagMs": {
+    "n": 1000,
+    "p50": 8044,
+    "p95": 14836,
+    "p99": 15553,
+    "max": 15942
+  },
+  "slowestClientPerFlipMs": {
+    "n": 10,
+    "p50": 15210,
+    "p95": 15942,
+    "p99": 15942,
+    "max": 15942
+  },
+  "medianClientPerFlipMs": {
+    "n": 10,
+    "p50": 7656,
+    "p95": 8986,
+    "p99": 8986,
+    "max": 8986
+  },
+  "serverFloorMs": {
+    "n": 10,
+    "p50": 454,
+    "p95": 976,
+    "p99": 976,
+    "max": 976
+  },
+  "adminApiMs": {
+    "n": 10,
+    "p50": 27,
+    "p95": 95,
+    "p99": 95,
+    "max": 95
+  },
+  "fetchesPerSecond": 6.7,
+  "modeSwitches": {},
+  "warnings": {
+    "Not Found": 100
+  },
+  "errors": 0,
+  "unleashCpuPct": {
+    "avg": 7.8,
+    "max": 12.84
+  },
+  "postgresCpuPct": {
+    "avg": 3.4,
+    "max": 12.07
+  },
+  "clientsRssMbMax": 6560
+}

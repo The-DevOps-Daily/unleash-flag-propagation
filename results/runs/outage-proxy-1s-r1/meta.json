@@ -1,0 +1,15 @@
+{
+  "codeHash": "7fce29349b8b884c",
+  "node": "v22.21.1",
+  "run": "outage-proxy-1s-r1-1797585226",
+  "kind": "outage",
+  "variant": "proxy",
+  "refreshMs": "1000",
+  "outageS": "60",
+  "afterS": "45",
+  "clients": "100",
+  "seed": "221",
+  "url": "http://127.0.0.1:8080/api",
+  "started": "2026-12-18T09:13:46Z",
+  "ended": "2026-12-18T09:16:09.050Z"
+}
